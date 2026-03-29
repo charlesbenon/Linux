@@ -26,7 +26,7 @@ steam
 This time it should open. 
 
 From there, go to **Setting > Interface and disable "Enable GPU accelerated rendering in web views (requires restart)"**.
-<img width="1388" height="1144" alt="Steam-Disable" src="https://github.com/user-attachments/assets/e2f6cd46-b76f-4366-a380-103c608469cd" />
+<img width="1388" height="1144" alt="Steam-Disable" src="https://github.com/charlesbenon/Linux/blob/main/Gaming/Pictures/Steam-Disable-GPU-Accelerated.png" />
 
 After that, your steam client interface should work and you can install your games the same way as it is on Windows.
 
@@ -38,7 +38,7 @@ For example, I have Red Dead Redemption 2 which is coming from Rockstart Games L
 In this case, you need to use Wine which will provide a compatibility layer between your windows Application and your Linux Operating System.
 
 First step it to install Wine and Wineglass (providing a GUI) from the Software Centre.
-<img width="1532" height="556" alt="Linux-Wine" src="https://github.com/user-attachments/assets/b1ea1898-b945-40f7-baca-ee50a40af53f" />
+<img width="1532" height="556" alt="Linux-Wine" src="https://github.com/charlesbenon/Linux/blob/main/Gaming/Pictures/Wineglass.png" />
 
 After that, open Wineglass:
 * Create a new prefix (Name is not important)
@@ -46,7 +46,7 @@ After that, open Wineglass:
 * Search for your .exec file (mine is Rockstar-Games-Launcher.exe)
 * This will trigger the client installation
 
-<img width="2048" height="767" alt="Linux-Wineglass" src="https://github.com/user-attachments/assets/798fbcc1-930e-43b8-aa9c-36f4514fc489" />
+<img width="2048" height="767" alt="Linux-Wineglass" src="https://github.com/charlesbenon/Linux/blob/main/Gaming/Pictures/Wine-Rockstar.png" />
 
 Final step, from Steam client, go to **Library > Add a Game** and look for the Rockstar Games Launcher.
 From there, you can play to this new game.
@@ -54,7 +54,7 @@ From there, you can play to this new game.
 # 4/ Steam Controller Issue
 
 Since I got a new keyboard (Kinesis Freestyle 2), it was recognized as Controller from Steam (can be checked from Steam > Settings > Controller).
-<img width="1353" height="1147" alt="steam-controller" src="https://github.com/user-attachments/assets/a23ccb48-50de-4616-afe6-a4e383525ff1" />
+<img width="1353" height="1147" alt="steam-controller" src="https://github.com/charlesbenon/Linux/blob/main/Gaming/Pictures/Steam-Controller.png" />
 
 This was only giving me problems with Fallout 4 (keyboard would just not respond, so, kind of annoying to play).
 After checking multiple forums of people having similar issues for years (all ending to https://github.com/denilsonsa/udev-joystick-blacklist), that is the configuration I got working:
